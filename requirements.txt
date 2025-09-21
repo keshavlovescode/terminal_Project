@@ -1,0 +1,5 @@
+psutil==5.9.8       # for system monitoring
+streamlit==1.39.0   # for web-based terminal UI
+nltk==3.9.1         # simple NLP parsing if needed
+transformers==4.44.2 # optional, for LLM-based AI commands
+torch==2.3.1        # required if using transformers
